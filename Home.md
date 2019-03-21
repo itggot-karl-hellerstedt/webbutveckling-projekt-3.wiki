@@ -1,0 +1,2 @@
+## 2019-03-21
+Idag har jag fortsatt med att lösa problemen med hur mina varor ska synas. Jag har gjort bilder till alla och griddat dem i den wrap-gridden. Vilket tog ett tag att göra. Hade problem med bilderna i att de var genomskinliga, men de behövde baara var i PNG form istället för JPG. Jag är 90% klar med första-sidan. Nästa gång ska jag göra färdigt JS för sörsta sidaN. och om jag hinner börjar jag med varukorgen för mobile (media-queries). 
